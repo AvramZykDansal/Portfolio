@@ -1,0 +1,263 @@
+header {
+    background: linear-gradient(to right, beige, pink);
+      border-radius: 20px;
+      border: 2px dotted teal;
+}
+
+.mogra-regular {
+  font-family: "Mogra", system-ui;
+  font-weight: 50;
+  font-style: normal;
+}
+
+img {
+    border-radius: 50%;
+    border: 2px solid magenta;
+    max-width: 100%;
+    height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+
+}
+
+body {
+    background-image: url("Black and Beige Modern Graphic Designer Student Portfolio_20260412_201459_0000.png");
+   
+    background-repeat: no-repeat; 
+    background-size: cover;
+    background-attachment: fixed; 
+    background-position: center;
+    background-color: #cccccc;  
+    }
+
+footer {
+    background-color: lightpink;
+    color: teal;
+    text-align: center;
+    padding: 10px;
+}
+    
+    /* the lines(not hr)*/
+  .custom-line {
+      margin: 15px auto;
+      padding: 0;
+      width: 85%;
+      border: none;
+      border-top: 5px solid white;
+  }
+  
+  .custom-line legend {
+      text-align: center;
+      padding: 0 20px;
+      font-weight: bold;
+      font-size: 20px;
+      color: Teal;
+      font-family: mogra;
+  }
+  
+  a {
+      border: 2px solid magenta;
+      border-radius: 10px;
+      margin: 10px;
+      padding: 10px;
+      background: linear-gradient(to top, white, pink);
+      color: teal;
+}
+
+#projects a {
+    font-family: mogra;
+}
+  
+  section {
+      background: linear-gradient(to right, beige, pink);
+      border-radius: 20px;
+      border: 2px dotted teal;
+      
+  }
+  
+  h1 {
+  color: white;
+  -webkit-text-stroke: 1px black;
+  font-size: 2em;
+  font-family: mogra;
+  text-align: center;
+}
+
+
+hr{
+    color: white;
+}
+
+
+div {
+    position: fixed;
+    font-size: 20px;
+    font-weight: bold;
+    top: 0;
+    color: teal;
+    z-index: 1001;
+    background: pink;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 94%;
+}
+
+.popup {
+  position: Sticky;
+  display: inline-block;
+  cursor: pointer;
+  left: 0:
+  
+}
+
+/* The actual popupp */
+.popup .popuptext {
+  visibility: hidden;
+  width: 160px;
+  background-color: #555;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -80px;
+}
+
+/* Toggle to Show the popup */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+    position: fixed;
+    border: 2px solid green;
+    top: 55px;
+    left: 90px;
+    width: 130px;
+    height: 50%;
+    background: linear-gradient(to top, white, lightgreen);
+    z-index: 1000;
+}
+
+/* contact design */
+
+#contact {
+    background-color: #f4f4f4;
+    padding: 40px 40px;
+}
+
+form {
+    max-width: 400px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 0;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"],
+button[type="submit"] {
+    background-color: teal;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 1.1em;
+    border-radius: 25px;
+    letter-spacing: 1px;
+    box-sizing: border-box;
+}
+
+input[type="submit"]:hover,
+button[type="submit"]:hover {
+    background-color: green;
+}
+
+input[type="submit"]:active,
+button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* animation (fade) in the popup */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+/* Responsive Design */
+
+@media (max-width: 428px) {
+
+header {
+    padding: 80px 20px;
+}
+header img {
+    width: 250px;
+    height: 250px;
+}
+h1 {
+    font-size: 40px;
+}
+fieldset legend {
+    font-size: 25px;
+}
+#projects .projectcontainer {
+    display: block;
+    font-size: 15px;
+    margin: 30px 0;
+}
+#header p, #about p, #skills ol, #projects a, #contact form {
+    font-size: 18px;
+    line-height: 2.0;
+}
+:placeholder-shown {
+    font-size: 15px;
+}
+input, textarea {
+    font-size: 15px;
+    padding: 10px;
+}   
+input[type="submit"] {
+    font-size: 10px;
+} 
+footer {
+        font-size: 10px;
+}
+}
+
+@media (max-width: 884px) {
+    
+#projects a {
+    display: block;
+ }
+   
+}
